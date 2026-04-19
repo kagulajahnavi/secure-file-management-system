@@ -1,0 +1,20 @@
+# Virtual environment
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Database files
+*.db
+users.db
+metadata.db
+
+# Security keys (CRITICAL TO IGNOR)
+master.key
+
+# Temporary directories and uploaded files
+downloads_temp/
+preview_temp/
+reads_temp/
+uploads_temp/
+vault/
